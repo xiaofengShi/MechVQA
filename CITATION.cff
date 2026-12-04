@@ -9,11 +9,17 @@ authors:
     given-names: Xiaofeng
     orcid: https://orcid.org/0009-0009-6052-7713
 repository-code: https://github.com/xiaofengShi/MechVQA
-url: https://arxiv.org/abs/2605.30794
+url: https://proceedings.mlr.press/v306/kou26c.html
 license: Apache-2.0
 preferred-citation:
-  type: article
+  type: conference-paper
   title: "MechVQA: Benchmarking and Enhancing Multimodal LLMs on Comprehensive Mechanical Drawing Understanding"
+  collection-title: "Proceedings of the 43rd International Conference on Machine Learning (ICML)"
+  volume: 306
+  start: 60495
+  end: 60522
+  publisher:
+    name: PMLR
   authors:
     - family-names: Kou
       given-names: Qian
@@ -31,5 +37,4 @@ preferred-citation:
     - family-names: Cao
       given-names: Dongxing
   year: 2026
-  doi: 10.48550/arXiv.2605.30794
-  url: https://arxiv.org/abs/2605.30794
+  url: https://proceedings.mlr.press/v306/kou26c.html

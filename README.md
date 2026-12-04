@@ -1,11 +1,18 @@
 # MechVQA: Benchmarking and Enhancing Multimodal LLMs on Comprehensive Mechanical Drawing Understanding
 
-[![Conference](https://img.shields.io/badge/ICML-2026-4B8BB2.svg)](https://icml.cc/virtual/2026/poster/66437)
+[![Proceedings](https://img.shields.io/badge/ICML%202026-PMLR%20v306-4B8BB2.svg)](https://proceedings.mlr.press/v306/kou26c.html)
+[![Poster](https://img.shields.io/badge/ICML-Poster%2066437-1e3a5f.svg)](https://icml.cc/virtual/2026/poster/66437)
 [![Website](https://img.shields.io/badge/Project-Website-216158.svg)](https://xiaofengshi.github.io/MechVQA/)
 [![Paper](https://img.shields.io/badge/arXiv-2605.30794-b31b1b.svg)](https://arxiv.org/abs/2605.30794)
 [![HuggingFace](https://img.shields.io/badge/🤗%20HF-Models%20%26%20Paper-ffbd21.svg)](https://huggingface.co/collections/XiaofengAlg/mechvqa)
 [![ModelScope](https://img.shields.io/badge/ModelScope-Collection-6b31e3.svg)](https://modelscope.cn/collections/xiaofengalg/MechVQA)
 [![Cite](https://img.shields.io/badge/Cite-CITATION.cff-0f766e.svg)](CITATION.cff)
+
+<p align="center">
+  <a href="https://xiaofengshi.github.io/MechVQA/">
+    <img src="docs/assets/overview.webp" alt="MechVQA benchmark overview across Recognition, Reasoning, and Judging tasks on mechanical engineering drawings" width="100%">
+  </a>
+</p>
 
 ## 🌐 Project Homepage
 
@@ -18,13 +25,13 @@ training method, datasets, model checkpoints, and citation.
 
 ---
 
-> **Official code repository** for the ICML 2026 paper *"MechVQA: Benchmarking and Enhancing Multimodal LLMs on Comprehensive Mechanical Drawing Understanding"*.
+> **Official code repository** for the ICML 2026 (PMLR Vol. 306) paper *"MechVQA: Benchmarking and Enhancing Multimodal LLMs on Comprehensive Mechanical Drawing Understanding"*.
 
 > If you use MechVQA, MechVL, or the released training and evaluation assets,
-> please cite the [paper](https://arxiv.org/abs/2605.30794). Machine-readable
+> please cite the [ICML 2026 proceedings paper](https://proceedings.mlr.press/v306/kou26c.html) ([arXiv](https://arxiv.org/abs/2605.30794)). Machine-readable
 > metadata are available in [CITATION.cff](CITATION.cff).
 
-> 🚧 **Status:** This repository is under **active development**. Inference code, the RL training framework, the public evaluation benchmark, the evaluation pipeline, the VQA-free data-generation pipeline, a compact SFT recipe, and a validated public VQA-only SFT train/validation release are available now. Model checkpoints and training data are released through ModelScope/HuggingFace links; additional internal training data are not included in this repository.
+> **Release v0.1.0 (ICML 2026 / PMLR Vol. 306):** Public inference scripts, the two-stage RL training framework (`EasyR1`), the public evaluation benchmark and evaluator, the VQA-free data-generation pipeline, a compact SFT recipe, and a validated public VQA-only SFT train/validation release are available now. Model checkpoints and public datasets are hosted on [Hugging Face](https://huggingface.co/collections/XiaofengAlg/mechvqa) and [ModelScope](https://modelscope.cn/collections/xiaofengalg/MechVQA); additional internal training data are not included in this repository.
 
 ---
 
@@ -279,28 +286,30 @@ Internal/manual routes such as expert source curation, human metadata correction
 If you find **MechVQA** or **MechVL** useful in your research, please ⭐ star this repository and cite our paper:
 
 ```bibtex
-@misc{kou2026mechvqabenchmarkingenhancingmultimodal,
-      title={MechVQA: Benchmarking and Enhancing Multimodal LLMs on Comprehensive Mechanical Drawing Understanding},
-      author={Qian Kou and Xiaofeng Shi and Yulin Li and Xiaosong Qiu and Xinyang Wang and Hua Zhou and Cao Dongxing},
-      year={2026},
-      eprint={2605.30794},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2605.30794}
+@inproceedings{kou2026mechvqa,
+  title     = {MechVQA: Benchmarking and Enhancing Multimodal LLMs on Comprehensive Mechanical Drawing Understanding},
+  author    = {Kou, Qian and Shi, Xiaofeng and Li, Yulin and Qiu, Xiaosong and Wang, Xinyang and Zhou, Hua and Cao, Dongxing},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning (ICML)},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {306},
+  pages     = {60495--60522},
+  year      = {2026},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v306/kou26c.html}
 }
 ```
 
 <details>
 <summary>Plain-text citation</summary>
 
-Qian Kou, Xiaofeng Shi, Yulin Li, Xiaosong Qiu, Xinyang Wang, Hua Zhou, and Cao Dongxing. 2026. *MechVQA: Benchmarking and Enhancing Multimodal LLMs on Comprehensive Mechanical Drawing Understanding.* arXiv:2605.30794. (Accepted to ICML 2026.)
+Qian Kou, Xiaofeng Shi, Yulin Li, Xiaosong Qiu, Xinyang Wang, Hua Zhou, and Dongxing Cao. 2026. *MechVQA: Benchmarking and Enhancing Multimodal LLMs on Comprehensive Mechanical Drawing Understanding.* In Proceedings of the 43rd International Conference on Machine Learning (ICML 2026), PMLR Vol. 306, pp. 60495–60522. https://proceedings.mlr.press/v306/kou26c.html (arXiv:2605.30794)
 
 </details>
 
 <details>
 <summary>APA 7th</summary>
 
-Kou, Q., Shi, X., Li, Y., Qiu, X., Wang, X., Zhou, H., & Cao, D. (2026). *MechVQA: Benchmarking and enhancing multimodal LLMs on comprehensive mechanical drawing understanding.* arXiv. https://arxiv.org/abs/2605.30794
+Kou, Q., Shi, X., Li, Y., Qiu, X., Wang, X., Zhou, H., & Cao, D. (2026). MechVQA: Benchmarking and enhancing multimodal LLMs on comprehensive mechanical drawing understanding. *Proceedings of the 43rd International Conference on Machine Learning (ICML)*, PMLR 306, 60495–60522. https://proceedings.mlr.press/v306/kou26c.html
 
 </details>
 
@@ -319,12 +328,13 @@ This project is released under the **Apache 2.0 License**. The `EasyR1/` RL fram
 
 MechVQA/MechVL are built on top of [Qwen3-VL](https://github.com/QwenLM/Qwen2.5-VL) and the [EasyR1/verl](https://github.com/volcengine/verl) RL framework. We thank their contributors.
 
-## ✉️ Contact
+## ✉️ Contact & Related Research
 
-- **Xiaofeng Shi** — <xfshi@baai.ac.cn>
+- **[Xiaofeng Shi](https://xiaofengshi.com/)** — <xfshi@baai.ac.cn> · [Research Index](https://xiaofengshi.com/research/#work-mechvqa) · [GitHub](https://github.com/xiaofengShi) · [Hugging Face](https://huggingface.co/XiaofengAlg) · [Google Scholar](https://scholar.google.com/citations?user=DJLXJtAAAAAJ&hl=en)
 - **Qian Kou** — <kouqian@baai.ac.cn>
 
-Beijing Academy of Artificial Intelligence (BAAI) · Institute of Information Engineering, CAS · Beijing University of Technology.
+Beijing Academy of Artificial Intelligence (BAAI) · Institute of Information Engineering, CAS · Beijing University of Technology.  
+Related post-training research: **[InstructReplay (arXiv:2611.32918)](https://github.com/xiaofengShi/InstructReplay)** · **[Full Research Index](https://xiaofengshi.com/research/)**.
 
 
 ## Star History
